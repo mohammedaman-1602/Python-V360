@@ -33,3 +33,19 @@ s2 = "  Python   "
 # l1 = ["Red", "yellow", "Blue"]
 
 # print("-".join(l1))
+
+# numbers = [10, 20, 30, 40]
+
+# new_numbers = numbers[:]
+
+# print(new_numbers)
+# print(new_numbers is numbers)
+
+
+s3 = "Photosynthesis"
+
+print(s3[0:5])
+print(s3[1:12:3])
+# print(s3[:7])
+# print(s3[4:])
+# print(s3[:])
